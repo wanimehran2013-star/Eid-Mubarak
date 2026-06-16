@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Eid ul Adha Mubarak | Wani Family</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#02140f,#06352b,#02140f);
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* Animated Stars */
+
+.star{
+    position:fixed;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 3s infinite alternate;
+    z-index:-1;
+}
+
+@keyframes twinkle{
+    from{
+        opacity:0.2;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+/* Hero Section */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero-content{
+    max-width:950px;
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Moon */
+
+.moon{
+    width:190px;
+    height:190px;
+    background:white;
+    border-radius:50%;
+    margin:0 auto 40px;
+    position:relative;
+    box-shadow:
+    0 0 40px rgba(255,255,255,0.8),
+    0 0 100px rgba(255,255,255,0.4);
+}
+
+.moon::after{
+    content:'';
+    width:160px;
+    height:160px;
+    background:#02140f;
+    position:absolute;
+    top:0;
+    left:45px;
+    border-radius:50%;
+}
+
+/* Heading */
+
+h1{
+    font-size:5rem;
+    margin-bottom:25px;
+    line-height:1.1;
+    background:linear-gradient(to right,#ffffff,#7fffd4,#ffffff);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+    font-size:1.4rem;
+    line-height:1.9;
+    color:#ddfff7;
+    margin-bottom:35px;
+}
+
+.special{
+    margin-top:30px;
+    font-size:1.25rem;
+    color:#ffe38f;
+    line-height:1.8;
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    padding:16px 38px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#19d39f,#0fa477);
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.4s;
+    box-shadow:0 10px 30px rgba(25,211,159,0.4);
+}
+
+.btn:hover{
+    transform:translateY(-5px) scale(1.05);
+}
+
+/* Quotes Section */
+
+.quotes{
+    padding:100px 10%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.07);
+    border:1px solid rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:35px;
+    border-radius:25px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+}
+
+.card p{
+    line-height:1.9;
+    color:#ecfffa;
+    font-size:1.05rem;
+}
+
+/* Countdown */
+
+.countdown-section{
+    padding:90px 20px;
+    text-align:center;
+}
+
+.countdown-title{
+    font-size:3rem;
+    margin-bottom:50px;
+    color:#7fffd4;
+}
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.box{
+    width:170px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    transition:0.4s;
+}
+
+.box:hover{
+    transform:scale(1.05);
+}
+
+.box h2{
+    font-size:3rem;
+    color:#7fffd4;
+}
+
+.box p{
+    margin-top:10px;
+    color:#ddd;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:60px 20px;
+    background:#01100d;
+}
+
+footer h2{
+    color:#7fffd4;
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+footer p{
+    line-height:1.9;
+    color:#ddd;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:3rem;
+    }
+
+    .subtitle{
+        font-size:1.05rem;
+    }
+
+    .countdown-title{
+        font-size:2rem;
+    }
+
+    .box{
+        width:140px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="moon"></div>
+
+<h1>Eid ul Adha Mubarak</h1>
+
+<p class="subtitle">
+May Allah bless you with happiness, success, peace,
+and endless mercy on this beautiful occasion of Eid ul Adha.
+May your sacrifices be accepted and your prayers answered.
+</p>
+
+<a href="#quotes" class="btn">Read Beautiful Wishes</a>
+
+<p class="special">
+🌙 Special Eid Wishes from <b>Wani's Family</b><br>
+Beautifully Designed & Developed by <b>Mehran Nisar Wani</b>
+</p>
+
+</div>
+
+</section>
+
+<!-- QUOTES -->
+
+<section class="quotes" id="quotes">
+
+<div class="card">
+<p>
+“Eid teaches us sacrifice, patience, faith, and humanity.
+May your life always shine with blessings.”
+</p>
+</div>
+
+<div class="card">
+<p>
+“May Allah accept your prayers and reward your sacrifices
+with happiness and success.”
+</p>
+</div>
+
+<div class="card">
+<p>
+“Wishing you peace, prosperity, and unforgettable moments
+with your loved ones.”
+</p>
+</div>
+
+<div class="card">
+<p>
+“Eid is a celebration of gratitude, kindness, and unity.
+Spread love everywhere.”
+</p>
+</div>
+
+<div class="card">
+<p>
+“May your home be filled with laughter, joy,
+and countless blessings this Eid.”
+</p>
+</div>
+
+<div class="card">
+<p>
+“On this sacred day, may Allah guide you toward success,
+peace, and endless happiness.”
+</p>
+</div>
+
+</section>
+
+<!-- COUNTDOWN -->
+
+<section class="countdown-section">
+
+<h2 class="countdown-title">
+✨ Countdown to Eid ✨
+</h2>
+
+<div class="countdown">
+
+<div class="box">
+<h2 id="days">0</h2>
+<p>Days</p>
+</div>
+
+<div class="box">
+<h2 id="hours">0</h2>
+<p>Hours</p>
+</div>
+
+<div class="box">
+<h2 id="minutes">0</h2>
+<p>Minutes</p>
+</div>
+
+<div class="box">
+<h2 id="seconds">0</h2>
+<p>Seconds</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>Eid ul Adha Mubarak 🌙</h2>
+
+<p>
+From <b>Wani's Family</b><br>
+With Love, Blessings & Prayers
+</p>
+
+<p style="margin-top:20px;">
+Crafted Specially by <b>Mehran Nisar Wani</b>
+</p>
+
+</footer>
+
+<script>
+
+/* Create Stars */
+
+for(let i=0;i<120;i++){
+
+    const star = document.createElement("div");
+
+    star.classList.add("star");
+
+    star.style.top = Math.random()*100+"vh";
+    star.style.left = Math.random()*100+"vw";
+
+    star.style.animationDuration =
+    (Math.random()*3+2)+"s";
+
+    document.body.appendChild(star);
+}
+
+/* Professional Countdown */
+
+const eidDate =
+new Date("2026-05-28T00:00:00").getTime();
+
+function updateCountdown(){
+
+    const now = new Date().getTime();
+
+    const distance = eidDate - now;
+
+    if(distance <= 0){
+
+        document.querySelector(".countdown").innerHTML =
+        `
+        <div style="
+            font-size:2.5rem;
+            color:#7fffd4;
+            font-weight:bold;
+        ">
+            🌙 Eid Mubarak 🌙
+        </div>
+        `;
+
+        return;
+    }
+
+    const days = Math.floor(
+        distance / (1000 * 60 * 60 * 24)
+    );
+
+    const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24))
+        / (1000 * 60 * 60)
+    );
+
+    const minutes = Math.floor(
+        (distance % (1000 * 60 * 60))
+        / (1000 * 60)
+    );
+
+    const seconds = Math.floor(
+        (distance % (1000 * 60))
+        / 1000
+    );
+
+    document.getElementById("days").innerHTML = days;
+    document.getElementById("hours").innerHTML = hours;
+    document.getElementById("minutes").innerHTML = minutes;
+    document.getElementById("seconds").innerHTML = seconds;
+}
+
+updateCountdown();
+
+setInterval(updateCountdown,1000);
+
+</script>
+
+</body>
+</html>
